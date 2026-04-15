@@ -1,0 +1,8 @@
+../Core/Src/bno055_stm32.c:8:16:BNO055_ReadRegister	1
+../Core/Src/bno055_stm32.c:15:13:BNO055_WriteRegister	1
+../Core/Src/bno055_stm32.c:20:9:BNO055_Init	4
+../Core/Src/bno055_stm32.c:65:6:BNO055_SetOperationMode	1
+../Core/Src/bno055_stm32.c:71:6:BNO055_SetPowerMode	1
+../Core/Src/bno055_stm32.c:76:16:BNO055_GetEulerAngles	1
+../Core/Src/bno055_stm32.c:94:17:BNO055_GetAccel	1
+../Core/Src/bno055_stm32.c:112:6:BNO055_GetCalibrationStatus	5
